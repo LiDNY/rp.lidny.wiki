@@ -1,5 +1,19 @@
 ## This page is in active construction, so not everything is outlined
 
+## First run
+
+### Clone repo (or just download i dont care :P)
+
+`git clone https://github.com/LiDNY/rp.lidny.git`
+
+### Copy the .env template and change it to your needs
+
+`cp env.template .env`
+
+### Run
+
+Run `sbt run`
+
 ### Language
 
-This website has 2 languages, when changing between them, it might redirect to rp.lidny.org, to change this, edit the [config file](https://github.com/LiDNY/rp.lidny/blob/main/app/utils/Config.java#L104) to your ddomain
+This website has 2 languages, when changing between them, it might redirect to rp.lidny.org, to change this, edit the [config file](https://github.com/LiDNY/rp.lidny/blob/main/app/utils/Config.java#L104) to your domain
