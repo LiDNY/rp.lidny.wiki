@@ -1,5 +1,7 @@
 ## This page is in active construction, so not everything is outlined
 
+_This tutorial assumes you have basic knowledge of the Linux terminal and have [MongoDB](https://www.mongodb.com/docs/manual/installation/) installed. This was only tested on Debian._
+
 ## First run
 
 ### Clone repo (or just download i dont care :P)
@@ -12,7 +14,13 @@
 
 ### Run
 
-Run `sbt run`
+_For this, you need [Java 17](https://adoptium.net/temurin/releases/?version=17) or later_
+
+To run, just use `sbt run`
+
+To build, use `sbt stage`, then run <directory>/target/universal/stage/bin/bahnbilder
+
+The database gets set up automatically
 
 ### Language
 
